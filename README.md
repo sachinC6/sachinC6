@@ -153,8 +153,6 @@ I'm always interested in connecting with students, engineers, researchers, and p
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=sachinC6&theme=tokyonight&hide_border=true)
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=sachinC6&theme=tokyo-night&hide_border=true)
-
 ### Learning by Building. Growing Through Engineering.
 
 </div>
