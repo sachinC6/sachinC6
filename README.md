@@ -11,7 +11,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-sachinC6-181717?style=flat-square&logo=github)](https://github.com/sachinC6)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=sachinC6&label=Profile%20Views&color=blue&style=flat-square)
-
+[![Starred on StarSwap](https://www.fenriryt.me/badge/sachinc6)](https://www.fenriryt.me/u/sachinc6?ref=badge)
 </div>
 
 ---
