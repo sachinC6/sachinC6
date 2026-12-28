@@ -35,7 +35,7 @@ I'm an electronics student focused on digital hardware design. I like taking a c
 
 ## Activity
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sachinC6&theme=tokyo-night&hide_border=true" alt="Contribution graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sachinC6&theme=tokyo-night&hide_border=true" alt="Contribution"/>
 
 </div>
 
@@ -43,10 +43,9 @@ I'm an electronics student focused on digital hardware design. I like taking a c
 - RTL design and digital verification
 - FSMs and synchronous systems
 - FPGA architecture and the ASIC design flow
-- Embedded systems with STM32
+
 
 ## 🤝 Let's Connect
-I'm happy to talk with students, engineers and researchers working in VLSI, FPGA or embedded systems.
 
 <div align="center">
 
