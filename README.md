@@ -20,17 +20,6 @@ I'm passionate about digital hardware design and understanding how logic circuit
 
 > **Turning digital logic into hardware through learning, experimentation, and building.**
 
----
-
-| Hardware Description Language | Verilog HDL |
-| Digital Design | Digital Logic, Combinational Logic, Sequential Logic, FSM |
-| RTL & Communication | RTL Design, UART, ALU, FIFO |
-| Embedded Systems | Embedded C, STM32 Fundamentals |
-| Simulation & Debugging | ModelSim, GTKWave, PICSimLab |
-| Development Tools | Git, GitHub, STM32CubeIDE |
-
----
-
 ## Open Source Contributor
 
 ---
