@@ -4,7 +4,7 @@
 
 ### Electronics Student | VLSI & RTL Design | Verilog HDL | FPGA
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C9A7&center=true&vCenter=true&width=600&lines=Designing+digital+circuits+in+Verilog;Exploring+VLSI+and+FPGA;Learning+by+Building)](https://git.io/typing-svg)
+![Terminal](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=800&color=39FF14&background=0D1117&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=150&lines=%24+whoami;Sachin+Chandra+%7C+VLSI+%26+RTL+Design;%24+iverilog+rca.v+tb.v+%26%26+vvp+a.out;Tested+512+vectors%2C+errors+%3D+0)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sachin-chandra-11b9843a6/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://sachinc6.github.io/sachin-portfolio/)
@@ -32,6 +32,16 @@ I'm an electronics student focused on digital hardware design. I like taking a c
 ![Verilog](https://img.shields.io/badge/Verilog-HDL-blue?style=flat-square)
 ![Icarus](https://img.shields.io/badge/Icarus-Verilog-green?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+![GitHub Streak](https://streak-stats.demolab.com?user=sachinC6&theme=tokyonight&hide_border=true)
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sachinC6&theme=tokyo-night&hide_border=true" alt="Contribution graph"/>
+
+</div>
 
 ## 🌱 Currently Learning
 - RTL design and digital verification
