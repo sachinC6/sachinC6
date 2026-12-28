@@ -16,8 +16,6 @@ I'm passionate about digital hardware design and understanding how logic circuit
 
 ## Open Source Contributor
 
----
-
 ## Currently Exploring
 - Verilog HDL and RTL Design
 - Digital Design Verification
