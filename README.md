@@ -1,7 +1,7 @@
  <div align="center">
 
 # Sachin
-
+## Open Source Contributor
 ### Electronics | VLSI Design & Technology | RTL Design | Verilog HDL | FPGA
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/sachin-chandra-11b9843a6/)
@@ -13,8 +13,6 @@
 I'm passionate about digital hardware design and understanding how logic circuits become real-world electronic systems.
 
 > **Turning digital logic into hardware through learning, experimentation, and building.**
-
-## Open Source Contributor
 
 ## Currently Exploring
 - Verilog HDL and RTL Design
