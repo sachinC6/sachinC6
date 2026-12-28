@@ -16,7 +16,7 @@
 
 ---
 
-I'm passionate about digital hardware design and understanding how logic circuits become real-world electronic systems. My interests include **VLSI, RTL Design, FPGA, Digital Electronics, and Embedded Systems**.
+I'm passionate about digital hardware design and understanding how logic circuits become real-world electronic systems.
 
 > **Turning digital logic into hardware through learning, experimentation, and building.**
 
