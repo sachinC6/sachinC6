@@ -1,6 +1,6 @@
  <div align="center">
 
-# Sachin Chandra
+# Sachin
 
 ### Electronics | VLSI Design & Technology | RTL Design | Verilog HDL | FPGA
 
@@ -9,8 +9,6 @@
 [![GitHub](https://img.shields.io/badge/GitHub-sachinC6-181717?style=flat-square&logo=github)](https://github.com/sachinC6)
 
 </div>
-
----
 
 I'm passionate about digital hardware design and understanding how logic circuits become real-world electronic systems.
 
