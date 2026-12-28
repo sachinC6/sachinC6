@@ -2,9 +2,7 @@
 
 # Sachin Chandra
 
-### Electronics | VLSI Design & Technology
-
-** RTL Design | Verilog HDL | FPGA **
+### Electronics | VLSI Design & Technology | RTL Design | Verilog HDL | FPGA
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/sachin-chandra-11b9843a6/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-222222?style=flat-square&logo=githubpages)](https://sachinc6.github.io/sachin-portfolio/)
