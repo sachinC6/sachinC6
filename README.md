@@ -5,7 +5,7 @@
 ### Electronics | VLSI Design & Technology | RTL Design | Verilog HDL | FPGA
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/sachin-chandra-11b9843a6/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-222222?style=flat-square&logo=githubpages)](https://sachinc6.github.io/sachin-portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=flat-square&logo=githubpages)](https://sachinc6.github.io/sachin-portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-sachinC6-181717?style=flat-square&logo=github)](https://github.com/sachinC6)
 
 </div>
