@@ -1,9 +1,5 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:00C9A7&height=180&section=header&text=Sachin%20Chandra&fontColor=ffffff&fontSize=48&animation=fadeIn" alt="Sachin Chandra"/>
-
-### Electronics Student | VLSI & RTL Design | Verilog HDL | FPGA
-
 ![Terminal](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=800&color=39FF14&background=0D1117&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=150&lines=%24+whoami;Sachin+Chandra+%7C+VLSI+%26+RTL+Design;%24+iverilog+rca.v+tb.v+%26%26+vvp+a.out;Tested+512+vectors%2C+errors+%3D+0)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sachin-chandra-11b9843a6/)
@@ -45,12 +41,8 @@ I'm an electronics student focused on digital hardware design. I like taking a c
 - FPGA architecture and the ASIC design flow
 
 
-## 🤝 Let's Connect
-
 <div align="center">
 
-### Learning by Building.
+### 💌 Let's Connect
 
 </div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:00C9A7&height=100&section=footer" alt=""/>
