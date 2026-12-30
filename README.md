@@ -19,10 +19,12 @@ I'm an electronics student focused on digital hardware design. I like taking a c
 
 | Project | What it covers |
 |---|---|
-| [4-Bit Ripple Carry Adder](https://github.com/sachinC6/4-bit-ripple-carry-adder-vlsi) | RTL, exhaustive testbench, delay and fault analysis (layout in progress) |
-| [4-Bit ALU](https://github.com/sachinC6/4-bit-verilog-alu) | Verilog ALU with testbench in Icarus Verilog |
-| [Synchronous FIFO](https://github.com/sachinC6/verilog-synchronous-fifo) | FIFO design in Verilog |
-| [UART](https://github.com/sachinC6/uart-verilog-project) | Serial communication in Verilog |
+| [APB UART Peripheral](https://github.com/sachinC6/apb-uart) | APB registers, TX/RX FIFOs, five self-checking testbenches, CI, Yosys synthesis |
+| [Asynchronous FIFO](https://github.com/sachinC6/verilog-async-fifo) | Clock domain crossing with Gray-code pointers |
+| [Synchronous FIFO](https://github.com/sachinC6/verilog-synchronous-fifo) | Self-checking testbench with a reference model |
+| [4-Bit Ripple Carry Adder](https://github.com/sachinC6/4-bit-ripple-carry-adder-vlsi) | Exhaustive test, delay analysis, fault simulation |
+| [UART](https://github.com/sachinC6/uart-verilog-project) | 8N1 transmitter and receiver with loopback test |
+| [4-Bit ALU](https://github.com/sachinC6/4-bit-verilog-alu) | Combinational design in Verilog |
 
 ## 🛠️ Tools
 ![Verilog](https://img.shields.io/badge/Verilog-HDL-blue?style=flat-square)
