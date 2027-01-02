@@ -3,7 +3,7 @@
 ![Terminal](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=800&color=39FF14&background=0D1117&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=150&lines=%24+whoami;Sachin+Chandra+%7C+VLSI+%26+RTL+Design;%24+iverilog+rca.v+tb.v+%26%26+vvp+a.out;Tested+512+vectors%2C+errors+%3D+0)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sachin-chandra-11b9843a6/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://ec.vlsi.workers.dev/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://sachinc6.github.io/sachin-portfolio/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sachin.ec.vlsi@gmail.com)
 
 **Turning digital logic into hardware by building, testing and learning.**
